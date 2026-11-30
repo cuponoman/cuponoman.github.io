@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://cuponoman.github.io/sitemap.xml
+

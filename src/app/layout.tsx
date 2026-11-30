@@ -13,6 +13,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
+  verification: {
+    google: "ERs77vdD64vebFIITBTx0sEEzeUTaMt_0awelotgQWI",
+  },
   title: "Cuponoman - Colecție Coduri de Reducere",
   description: "Pachete NPM open-source cu coduri de reducere pentru cele mai populare magazine online din România. Creat de echipa Cuponoman.",
   keywords: ["coduri reducere", "cupoane", "voucher", "romania", "npm", "open source", "cod reducere", "cod promotional"],

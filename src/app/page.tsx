@@ -45,28 +45,28 @@ const repositories = [
 ];
 
 const categoryColors: Record<string, string> = {
-  "Fashion": "bg-pink-500/20 text-pink-300 border-pink-500/30",
-  "Retail": "bg-blue-500/20 text-blue-300 border-blue-500/30",
-  "Cărți": "bg-amber-500/20 text-amber-300 border-amber-500/30",
-  "Farmacie": "bg-emerald-500/20 text-emerald-300 border-emerald-500/30",
-  "Cărți & Jucării": "bg-orange-500/20 text-orange-300 border-orange-500/30",
-  "Jucării": "bg-orange-500/20 text-orange-300 border-orange-500/30",
-  "Încălțăminte": "bg-violet-500/20 text-violet-300 border-violet-500/30",
-  "Electronice": "bg-cyan-500/20 text-cyan-300 border-cyan-500/30",
-  "Electrocasnice": "bg-teal-500/20 text-teal-300 border-teal-500/30",
-  "Cosmetice": "bg-rose-500/20 text-rose-300 border-rose-500/30",
-  "Parfumuri": "bg-fuchsia-500/20 text-fuchsia-300 border-fuchsia-500/30",
-  "Lingerie": "bg-pink-400/20 text-pink-300 border-pink-400/30",
-  "Gaming": "bg-indigo-500/20 text-indigo-300 border-indigo-500/30",
-  "Telefoane": "bg-purple-500/20 text-purple-300 border-purple-500/30",
-  "Lentile": "bg-sky-300/20 text-sky-200 border-sky-300/30",
-  "Ochelari": "bg-sky-400/20 text-sky-300 border-sky-400/30",
-  "Detergenți": "bg-lime-400/20 text-lime-300 border-lime-400/30",
-  "Livrare mâncare": "bg-yellow-400/20 text-yellow-300 border-yellow-400/30",
-  "Bancă": "bg-blue-600/20 text-blue-300 border-blue-600/30",
-  "Pet Shop": "bg-yellow-500/20 text-yellow-300 border-yellow-500/30",
-  "Securitate": "bg-red-500/20 text-red-300 border-red-500/30",
-  "Auto": "bg-sky-500/20 text-sky-300 border-sky-500/30",
+  "Fashion": "bg-pink-100 text-pink-800 border-pink-200",
+  "Retail": "bg-blue-100 text-blue-800 border-blue-200",
+  "Cărți": "bg-amber-100 text-amber-800 border-amber-200",
+  "Farmacie": "bg-emerald-100 text-emerald-800 border-emerald-200",
+  "Cărți & Jucării": "bg-orange-100 text-orange-800 border-orange-200",
+  "Jucării": "bg-orange-100 text-orange-800 border-orange-200",
+  "Încălțăminte": "bg-violet-100 text-violet-800 border-violet-200",
+  "Electronice": "bg-cyan-100 text-cyan-800 border-cyan-200",
+  "Electrocasnice": "bg-teal-100 text-teal-800 border-teal-200",
+  "Cosmetice": "bg-rose-100 text-rose-800 border-rose-200",
+  "Parfumuri": "bg-fuchsia-100 text-fuchsia-800 border-fuchsia-200",
+  "Lingerie": "bg-pink-100 text-pink-800 border-pink-200",
+  "Gaming": "bg-indigo-100 text-indigo-800 border-indigo-200",
+  "Telefoane": "bg-purple-100 text-purple-800 border-purple-200",
+  "Lentile": "bg-sky-100 text-sky-800 border-sky-200",
+  "Ochelari": "bg-sky-100 text-sky-800 border-sky-200",
+  "Detergenți": "bg-lime-100 text-lime-800 border-lime-200",
+  "Livrare mâncare": "bg-yellow-100 text-yellow-800 border-yellow-200",
+  "Bancă": "bg-blue-100 text-blue-800 border-blue-200",
+  "Pet Shop": "bg-yellow-100 text-yellow-800 border-yellow-200",
+  "Securitate": "bg-red-100 text-red-800 border-red-200",
+  "Auto": "bg-sky-100 text-sky-800 border-sky-200",
 };
 
 export default function Home() {
@@ -89,8 +89,8 @@ export default function Home() {
             <span className="text-lg md:text-xl font-bold gradient-text">Cuponoman</span>
           </div>
           <Button asChild variant="outline" size="sm" className="border-primary/50 text-xs md:text-sm">
-            <a href="https://Cuponoman.ro" target="_blank" rel="noopener">
-              <span className="hidden sm:inline">Vizitează </span>Cuponoman.ro
+            <a href="https://cuponoman.ro" target="_blank" rel="noopener">
+              <span className="hidden sm:inline">Vizitează </span>cuponoman.ro
             </a>
           </Button>
         </div>
@@ -144,7 +144,7 @@ export default function Home() {
                       cod-reducere-{repo.slug}
                     </CardDescription>
                   </div>
-                  <Badge variant="outline" className={`shrink-0 text-xs ${categoryColors[repo.category] || "bg-gray-500/20 text-gray-300"}`}>
+                  <Badge variant="outline" className={`shrink-0 text-xs ${categoryColors[repo.category] || "bg-gray-100 text-gray-700 border-gray-200"}`}>
                     {repo.category}
                   </Badge>
                 </div>
@@ -189,7 +189,7 @@ export default function Home() {
         <div className="container mx-auto px-4 text-center">
           <p className="text-muted-foreground">
             Creat cu ❤️ de echipa{" "}
-            <a href="https://Cuponoman.ro" className="text-primary footer-link">
+            <a href="https://cuponoman.ro" className="text-primary footer-link">
               Cuponoman
             </a>
           </p>
